@@ -1,0 +1,23 @@
+# فایل‌های محیطی و قفل نصب (در دیپلوی GitHub نباید بازنویسی شوند)
+.env
+.env.*
+!.env.example
+config/installed.lock
+config/schema_*.lock
+
+# فایل‌های بارگذاری‌شده کاربران و نسخه‌های پشتیبان
+storage/audio/*
+!storage/audio/.gitkeep
+storage/backups/*
+!storage/backups/.gitkeep
+uploads/images/*
+!uploads/images/.gitkeep
+uploads/docs/*
+!uploads/docs/.gitkeep
+
+# فایل‌های سیستمی و موقت
+*.rahyad
+*.mmih
+*.log
+.DS_Store
+Thumbs.db
